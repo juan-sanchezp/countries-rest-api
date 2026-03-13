@@ -1,4 +1,4 @@
-package co.edu.unicauca.asae.core.modelo;
+package co.edu.unicauca.asae.core.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
